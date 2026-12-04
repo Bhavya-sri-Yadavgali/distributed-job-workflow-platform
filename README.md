@@ -34,7 +34,7 @@ This project separates **request handling** from **job execution** using asynchr
                   ┌────────┴────────┐
                   ▼                 ▼
            ┌─────────────┐   ┌─────────────┐
-           │ PostgreSQL  │   │    Queue    │
+           │ PostgreSQL  │   │    MQueue   │
            │             │   │             │
            │ Job State   │   │ Pending Work│
            └─────────────┘   └──────┬──────┘
