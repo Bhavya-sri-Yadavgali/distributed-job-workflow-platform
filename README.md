@@ -308,7 +308,6 @@ The system will eventually be evaluated using:
 - Failure rates
 - Database performance
 - Behavior under load
-
 ---
 
 ## 🔐 Security Considerations
