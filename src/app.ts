@@ -1,4 +1,5 @@
 import Fastify from "fastify";
+import { jobRoutes } from "./modules/jobs/job.routes";
 
 export function buildApp() {
   const app = Fastify({
@@ -10,6 +11,6 @@ export function buildApp() {
       status: "ok",
     };
   });
-
+app.register(jobRoutes);
   return app;
 }
