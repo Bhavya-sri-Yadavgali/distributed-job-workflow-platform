@@ -1,6 +1,5 @@
 import Fastify from "fastify";
 import { jobRoutes } from "./modules/jobs/job.routes";
-
 export function buildApp() {
   const app = Fastify({
     logger: true,
@@ -14,3 +13,10 @@ export function buildApp() {
 app.register(jobRoutes);
   return app;
 }
+
+
+// Invoke-RestMethod `
+//   -Method Post `
+//   -Uri http://localhost:3000/jobs `
+//   -ContentType "application/json" `
+//   -Body '{"name":"send-email","type":"email","payload":{"to":"test@example.com"},"priority":5}'
