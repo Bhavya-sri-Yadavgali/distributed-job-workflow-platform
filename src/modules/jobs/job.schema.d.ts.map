@@ -1,0 +1,1 @@
+{"version":3,"file":"job.schema.d.ts","sourceRoot":"","sources":["job.schema.ts"],"names":[],"mappings":"AAAA,eAAO,MAAM,eAAe;IAC1B,IAAI;QACF,IAAI;QACJ,QAAQ;QACR,oBAAoB;QACpB,UAAU;YACR,IAAI;gBACF,IAAI;gBACJ,SAAS;;YAEX,IAAI;gBACF,IAAI;gBACJ,SAAS;;YAEX,OAAO;gBACL,IAAI;;YAEN,QAAQ;gBACN,IAAI;gBACJ,OAAO;gBACP,OAAO;;;;CAId,CAAC"}

@@ -1,5 +1,5 @@
 import Fastify from "fastify";
-import { jobRoutes } from "./modules/jobs/job.routes";
+import { jobRoutes } from "./modules/jobs/job.routes.js";
 export function buildApp() {
   const app = Fastify({
     logger: true,
